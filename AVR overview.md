@@ -46,8 +46,8 @@ This document tries to group mostly similar AVR devices in tables. In this docum
 |   1 | RESET     |           |           | **PA2**, **dW**             | PA2, dW, **PCINT10**        |
 |   2 | PD0       |           | **RXD**   | RXD                         | RXD, **PCINT11**            |
 |   3 | PD1       |           | **TXD**   | TXD                         | TXD, **PCINT12**            |
-|   4 | XTAL2     |           |           |                             | **PA1**, **PCINT9**         |
-|   5 | XTAL1     |           |           |                             | **PA0**, **PCINT8**         |
+|   4 | XTAL2     |           |           | **PA1**                     | PA1, **PCINT9**             |
+|   5 | XTAL1     |           |           | **PA0**                     | PA0, **CLKI**, **PCINT8**   |
 |   6 | PD2, INT0 |           |           | **XCK**, **CKOUT**          | XCK, CKOUT, **PCINT13**     |
 |   7 | PD3       |           | **INT1**  | INT1                        | INT1, **PCINT14**           |
 |   8 | PD4, T0   |           |           |                             | **PCINT15**                 |
@@ -119,48 +119,48 @@ This document tries to group mostly similar AVR devices in tables. In this docum
 | ATmega161  |   16K | 1024B |   512B |  8MHz |          130 | 2002            |
 | ATmega162  |   16K | 1024B |   512B | 16MHz |          131 | 2002            |
 
-| Pin | Common    | AT90S8414<br />AT90S8515 | ATmega8515        | ATmega161 | ATmega162                  |
-| --: | --------- | ------------------------ | ----------------- | --------- | -------------------------- |
-|   1 | PB0, T0   |                          | **OC0**           | OC0       | OC0                        |
-|   2 | PB1, T1   |                          |                   | **OC2**   | OC2                        |
-|   3 | PB2, AIN0 |                          |                   | **RXD1**  | RXD1                       |
-|   4 | PB3, AIN1 |                          |                   | **TXD1**  | TXD1                       |
-|   5 | PB4, SS   |                          |                   |           | **OC3B**                   |
-|   6 | PB5, MOSI |                          |                   |           |                            |
-|   7 | PB6, MISO |                          |                   |           |                            |
-|   8 | PB7, SCK  |                          |                   |           |                            |
-|   9 | RESET     |                          |                   |           |                            |
-|  10 | PD0, RXD  |                          |                   | **RXD0**  | RXD0                       |
-|  11 | PD1, TXD  |                          |                   | **TXD0**  | TXD0                       |
-|  12 | PD2, INT0 |                          |                   |           | **XCK1**                   |
-|  13 | PD3, INT1 |                          |                   |           | **ICP3**                   |
-|  14 | PD4       |                          | **XCK**           | **TOSC1** | **OSC3A**, **XCK0**, TOSC1 |
-|  15 | PD5, OC1A |                          |                   | **TOSC2** | TOSC2                      |
-|  16 | PD6, WR   |                          |                   |           |                            |
-|  17 | PD7, WD   |                          |                   |           |                            |
-|  18 | XTAL2     |                          |                   |           |                            |
-|  19 | XTAL1     |                          |                   |           |                            |
-|  20 | GND       |                          |                   |           |                            |
-|  21 | PC0, A8   |                          |                   |           | **PCINT8**                 |
-|  22 | PC1, A9   |                          |                   |           | **PCINT9**                 |
-|  23 | PC2, A10  |                          |                   |           | **PCINT10**                |
-|  24 | PC3, A11  |                          |                   |           | **PCINT11**                |
-|  25 | PC4, A12  |                          |                   |           | **TCK**, **PCINT12**       |
-|  26 | PC5, A13  |                          |                   |           | **TMS**, **PCINT13**       |
-|  27 | PC6, A14  |                          |                   |           | **TDO**, **PCINT14**       |
-|  28 | PC7, A15  |                          |                   |           | **TDI**, **PCINT15**       |
-|  29 | OC1B      |                          | **PE2**, **OC1B** | PE2, OC1B | PE2, OC1B                  |
-|  30 | ALE       |                          | **PE1**           | PE1       | PE1                        |
-|  31 | ICP       |                          | **PE0**, **INT2** | PE0, INT2 | PE0, **ICP1**, INT2        |
-|  32 | PA7, AD7  |                          |                   |           | **PCINT7**                 |
-|  33 | PA6, AD6  |                          |                   |           | **PCINT6**                 |
-|  34 | PA5, AD5  |                          |                   |           | **PCINT5**                 |
-|  35 | PA4, AD4  |                          |                   |           | **PCINT4**                 |
-|  36 | PA3, AD3  |                          |                   |           | **PCINT3**                 |
-|  37 | PA2, AD2  |                          |                   |           | **PCINT2**                 |
-|  38 | PA1, AD1  |                          |                   |           | **PCINT1**                 |
-|  39 | PA0, AD0  |                          |                   |           | **PCINT0**                 |
-|  40 | VCC       |                          |                   |           |                            |
+| Pin | Common    | AT90S4414<br />AT90S8515 | ATmega8515        | ATmega161 | ATmega162                 |
+| --: | --------- | ------------------------ | ----------------- | --------- | ------------------------- |
+|   1 | PB0, T0   |                          | **OC0**           | OC0       | OC0                       |
+|   2 | PB1, T1   |                          |                   | **OC2**   | OC2                       |
+|   3 | PB2, AIN0 |                          |                   | **RXD1**  | RXD1                      |
+|   4 | PB3, AIN1 |                          |                   | **TXD1**  | TXD1                      |
+|   5 | PB4, SS   |                          |                   |           | **OC3B**                  |
+|   6 | PB5, MOSI |                          |                   |           |                           |
+|   7 | PB6, MISO |                          |                   |           |                           |
+|   8 | PB7, SCK  |                          |                   |           |                           |
+|   9 | RESET     |                          |                   |           |                           |
+|  10 | PD0, RXD  |                          |                   | **RXD0**  | RXD0                      |
+|  11 | PD1, TXD  |                          |                   | **TXD0**  | TXD0                      |
+|  12 | PD2, INT0 |                          |                   |           | **XCK1**                  |
+|  13 | PD3, INT1 |                          |                   |           | **ICP3**                  |
+|  14 | PD4       |                          | **XCK**           | **TOSC1** | **OC3A**, **XCK0**, TOSC1 |
+|  15 | PD5, OC1A |                          |                   | **TOSC2** | TOSC2                     |
+|  16 | PD6, WR   |                          |                   |           |                           |
+|  17 | PD7, WD   |                          |                   |           |                           |
+|  18 | XTAL2     |                          |                   |           |                           |
+|  19 | XTAL1     |                          |                   |           |                           |
+|  20 | GND       |                          |                   |           |                           |
+|  21 | PC0, A8   |                          |                   |           | **PCINT8**                |
+|  22 | PC1, A9   |                          |                   |           | **PCINT9**                |
+|  23 | PC2, A10  |                          |                   |           | **PCINT10**               |
+|  24 | PC3, A11  |                          |                   |           | **PCINT11**               |
+|  25 | PC4, A12  |                          |                   |           | **TCK**, **PCINT12**      |
+|  26 | PC5, A13  |                          |                   |           | **TMS**, **PCINT13**      |
+|  27 | PC6, A14  |                          |                   |           | **TDO**, **PCINT14**      |
+|  28 | PC7, A15  |                          |                   |           | **TDI**, **PCINT15**      |
+|  29 | OC1B      |                          | **PE2**, **OC1B** | PE2, OC1B | PE2, OC1B                 |
+|  30 | ALE       |                          | **PE1**           | PE1       | PE1                       |
+|  31 | ICP       |                          | **PE0**, **INT2** | PE0, INT2 | PE0, **ICP1**, INT2       |
+|  32 | PA7, AD7  |                          |                   |           | **PCINT7**                |
+|  33 | PA6, AD6  |                          |                   |           | **PCINT6**                |
+|  34 | PA5, AD5  |                          |                   |           | **PCINT5**                |
+|  35 | PA4, AD4  |                          |                   |           | **PCINT4**                |
+|  36 | PA3, AD3  |                          |                   |           | **PCINT3**                |
+|  37 | PA2, AD2  |                          |                   |           | **PCINT2**                |
+|  38 | PA1, AD1  |                          |                   |           | **PCINT1**                |
+|  39 | PA0, AD0  |                          |                   |           | **PCINT0**                |
+|  40 | VCC       |                          |                   |           |                           |
 
 | Model      | Flash |    RAM | EEPROM |  Fmax | Instructions | Available since |
 | ---------- | ----: | -----: | -----: | ----: | -----------: | --------------- |
@@ -191,7 +191,7 @@ This document tries to group mostly similar AVR devices in tables. In this docum
 |  11 | GND        |                          |           |            |                                       |                       |                                            |
 |  12 | XTAL2      |                          |           |            |                                       |                       |                                            |
 |  13 | XTAL1      |                          |           |            |                                       |                       |                                            |
-|  14 | PD0, RXD   |                          |           |            |                                       | **RXD0**, **PCINT24** | RXD0, PCINT24                              | **T3**, RXD0, PCINT24                                                  |
+|  14 | PD0, RXD   |                          |           |            |                                       | **RXD0**, **PCINT24** | RXD0, PCINT24                              | RXD0, PCINT24, **T3** (only 1284/1284P)                                |
 |  15 | PD1, TXD   |                          |           |            |                                       | **TXD0**, **PCINT25** | TXD0, PCINT25                              | TXD0, PCINT25                                                          |
 |  16 | PD2, INT0  |                          |           |            |                                       | **PCINT26**           | **RXD1**, PCINT26                          | RXD1, PCINT26                                                          |
 |  17 | PD3, INT1  |                          |           |            |                                       | **PCINT27**           | **TXD1**, PCINT27                          | TXD1, PCINT27                                                          |
