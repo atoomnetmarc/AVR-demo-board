@@ -21,7 +21,7 @@
 <text text-anchor="start" x="134" y="-98.7" font-family="Times New Roman,serif" font-size="14.00">start</text>
 <text text-anchor="start" x="114" y="-83.7" font-family="Times New Roman,serif" font-size="14.00">LED1=blue</text>
 <text text-anchor="start" x="114" y="-68.7" font-family="Times New Roman,serif" font-size="14.00">LED2=blue</text>
-<text text-anchor="start" x="98" y="-53.7" font-family="Times New Roman,serif" font-size="14.00">timer=rand(1, 5)s</text>
+<text text-anchor="start" x="98" y="-53.7" font-family="Times New Roman,serif" font-size="14.00">timer=rand(1, 5.4)s</text>
 </g>
 <!-- RESET&#45;&gt;start -->
 <g id="edge1" class="edge">

@@ -34,7 +34,7 @@ void setPixel(int8_t x, int8_t y, bool value)
         matrixNew[x] &= ~_BV(y);
 }
 
-// Gets the value of a pixel. Negative values will wrap around.
+// Gets the value of a pixel. Coordinates just outside the matrix wrap around.
 bool getPixel(int8_t x, int8_t y)
 {
     if (x > 15)
@@ -171,7 +171,7 @@ void gameLoop(void)
         // Count to n*1ms
         msCounter = 250;
 
-        // Do scrolling
+        // Show the next generation
         game();
     }
 

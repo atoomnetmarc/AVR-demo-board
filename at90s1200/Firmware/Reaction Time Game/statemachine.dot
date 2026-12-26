@@ -5,7 +5,7 @@ digraph finite_state_machine {
 
     RESET -> start [label = "reset"];
 
-    start [label = <start<br/>LED1=blue<br />LED2=blue<br />timer=rand(1, 5)s> ]
+    start [label = <start<br/>LED1=blue<br />LED2=blue<br />timer=rand(1, 5.4)s> ]
     start -> wait;
 
     wait [label = <wait<br/>timer-->]

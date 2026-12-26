@@ -20,8 +20,8 @@ modulo:
 
     */
 modulo_loop:
-    cp temp2, temp1
-    brsh modulo_end
+    cp temp1, temp2
+    brlo modulo_end
     sub temp1, temp2
     rjmp modulo_loop
 modulo_end:

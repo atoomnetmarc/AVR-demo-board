@@ -24,7 +24,7 @@ game_state_start_begin:
     sbr temp1, _BV(LED1B) | _BV(LED2B)
     out _SFR_IO_ADDR(LEDPORT), temp1
 
-    // temp1=rand(0, 40)
+    // temp1=rand(0, 44)
     ldi temp2, 45
     mov temp1, random
     rcall modulo
@@ -33,7 +33,7 @@ game_state_start_begin:
     ldi temp2, 10
     add temp1, temp2
 
-    // Set timer to some value between 5 and 50.
+    // Set timer to some value between 10 and 54 (1.0 to 5.4 seconds).
     mov game_timer, temp1
 
     // Set next game state
