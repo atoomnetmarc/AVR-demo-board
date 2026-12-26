@@ -41,7 +41,7 @@ TIMER0_OVF0_vect:
     cp isr_counter_100ms, isr_temp
     brne isr_counter_100ms_end
     clr isr_counter_100ms
-    // Signal that 100 millisecond has passed
+    // Signal that 100 milliseconds have passed
     sbr event, _BV(EV_100ms)
 isr_counter_100ms_end:
 

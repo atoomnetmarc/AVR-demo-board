@@ -93,7 +93,7 @@ void game(void)
     static uint16_t stablecounter = 0;
     static uint16_t samecounter = 0;
     static uint16_t cyclecounter = 0;
-    // Determine game if game is frozen, dead or alive.
+    // Determine if the game is frozen, dead or alive.
 
     uint16_t matrixNewPixels = 0;
     uint16_t matrixPixels = 0;
@@ -118,20 +118,20 @@ void game(void)
 
     cyclecounter++;
 
-    // Erase matrix if number of cells alive stays the same for a while or if pattern does not end.
+    // Erase matrix if the number of living cells stays the same for a while or if the pattern does not end.
     if (samecounter > 8 || stablecounter > 40 || cyclecounter > 240)
     {
         memset((void *)matrixNew, 0, sizeof(matrixNew));
         cyclecounter = 0;
     }
 
-    // Randomize matrix if all cells dead.
+    // Randomize matrix if all cells are dead.
     if (deadcounter >= 4)
         randomize();
 
     memcpy((void *)matrix, (void *)matrixNew, sizeof(matrix));
 
-    // Loop though all pixels.
+    // Loop through all pixels.
     for (int8_t y = 0; y < 8; y++)
     {
 

@@ -1,8 +1,8 @@
 # But why?
 
-This document tries to group mostly similar AVR devices in tables. In this document each device table has some vintage AT90S\* (DIP) part as the first ancestor and all the serial programmable known pin-compatible more recent parts.
+This document groups mostly similar AVR devices in tables. Each table starts with a vintage AT90S\* (DIP) part as the first ancestor. After that come all known newer parts that are pin-compatible and serially programmable.
 
-**Bold** introduces new function, move or name change for a pin.
+**Bold** marks a pin function that is new, moved or renamed.
 
 # 8-pin
 

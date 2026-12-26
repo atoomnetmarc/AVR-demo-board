@@ -46,7 +46,7 @@ game_state_wait_begin:
     cp temp1, game_state_current
     brne game_state_wait_end
 
-    // Are both button pressed?
+    // Are both buttons pressed?
 detect_loose_both_begin:
     sbrs event, EV_BUTTON1
     rjmp detect_loose_both_end
@@ -106,7 +106,7 @@ game_state_player_wait_begin:
     cp temp1, game_state_current
     brne game_state_player_wait_end
 
-    // Are both button pressed?
+    // Are both buttons pressed?
 detect_win_both_begin:
     sbrs event, EV_BUTTON1
     rjmp detect_win_both_end

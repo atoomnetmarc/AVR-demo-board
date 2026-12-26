@@ -1,15 +1,21 @@
 # Reaction Time Game
 
-2 players battle for the fastest reaction time. Game automatically starts when MCU is powered on. Players must press button when blue LED turn off. This will happen after a random amount of time.
+2 players battle for the fastest reaction time. The game starts automatically when you power on the MCU. Press your button when the blue LED turns off. This happens after a random amount of time.
 
-The fastest reaction time is indicated by a few seconds of green LED. Slowest reaction time is indicated by red LED. When somehow both players are equally fast, because buttons are samples 1000 times a second, then both get green LED. When no reaction was given, both get red LED. Pressed too early? Red.
+The LEDs show the result for a few seconds:
 
-Randomness is generated when a button is pressed.
+- Fastest player: green.
+- Slowest player: red.
+- Both players equally fast: both green. This can happen because the game samples the buttons 1000 times a second.
+- Nobody reacts: both red.
+- Pressed too early? Red.
+
+A button press generates the randomness.
 
 State machine:\
 ![](statemachine.svg)
 
-This game was specifically written in gcc assembly for the RAM-less AT90S1200, but also made working on pin-compatible newer AVR parts.
+I wrote this game in GCC assembly specifically for the RAM-less AT90S1200, but it also works on newer pin-compatible AVR parts.
 
 | MCU           | tested?                   |
 | --            | --                        |
