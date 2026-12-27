@@ -36,6 +36,7 @@ This document groups mostly similar AVR devices in tables. Each table starts wit
 | ----------- | ----: | ---: | -----: | ----: | -----------: | --------------- |
 | AT90S1200   |    1K |    - |    64B | 12MHz |           89 | 1996            |
 | AT90S1300   |    1K |    - |   128B | 24MHz |           89 | N/A             |
+| AT90S2312   |    2K |  64B |   128B | 24MHz |          118 | N/A             |
 | AT90S2313   |    2K | 128B |   128B | 10MHz |          118 | 1998            |
 | ATtiny2313  |    2K | 128B |   128B | 20MHz |          120 | 2003            |
 | ATtiny2313A |    2K | 128B |   128B | 20MHz |          120 | 2009            |
@@ -113,6 +114,7 @@ This document groups mostly similar AVR devices in tables. Each table starts wit
 
 | Model      | Flash |   RAM | EEPROM |  Fmax | Instructions | Available since |
 | ---------- | ----: | ----: | -----: | ----: | -----------: | --------------- |
+| AT90S8414  |    8K |  256B |   256B | 24MHz |          120 | N/A             |
 | AT90S4414  |    4K |  256B |   256B |  8MHz |          118 | 1999            |
 | AT90S8515  |    8K |  512B |   512B |  8MHz |          118 | 1999            |
 | ATmega161  |   16K | 1024B |   512B |  8MHz |          130 | 1999            |
