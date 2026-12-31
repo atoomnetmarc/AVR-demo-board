@@ -1,3 +1,5 @@
+Try the boards in your browser: <https://atoomnetmarc.github.io/AVR-demo-board/>. The demo runs the firmware of the AT90S1200 and AT90S2323 boards on a simulated chip. See [how it works](demo/README.md).
+
 # AT90S1200
 
 Demo board for the 20-pin AT90S1200 and AT90S2313 microcontrollers.

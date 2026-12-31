@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>AVR demo board</title>
+  <style>
+    body { margin: 0 auto; padding: 1.5rem; max-width: 1200px; font: 16px/1.5 system-ui, sans-serif; background: #0b0c10; color: #e8e8e8; }
+    h1 { margin: 0; font-size: 1.5rem; }
+    a { color: #7fb0ff; }
+    main { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem 2rem; }
+    #board { position: relative; width: 100%; max-width: min(720px, calc(100vh - 3rem)); aspect-ratio: 1; margin: 0 auto; }
+    canvas { display: block; width: 100%; height: 100%; }
+    canvas.drawable { cursor: crosshair; }
+    #board button { position: absolute; width: 7.5%; height: 7.5%; padding: 0; transform: translate(-50%, -50%); border: 0; border-radius: 8px; background: none; cursor: pointer; touch-action: none; }
+    #board button:hover { box-shadow: 0 0 0 3px #ffffff80; }
+    #board button:active, #board button.pressed { background: #0006; }
+    #board .key { width: 9.5%; height: 9.5%; border: 1px solid #888; border-bottom-width: 6px; background: #f2f2ee; color: #222; font: bold clamp(1rem, 4vw, 2rem) system-ui, sans-serif; }
+    #board .key.pressed { border-bottom-width: 1px; background: #ffd75e; }
+    #score { border-collapse: collapse; margin: 1rem 0; }
+    #score th, #score td { padding: .3rem 1rem .3rem 0; text-align: left; font-variant-numeric: tabular-nums; }
+    #score td { min-width: 6rem; font-size: 1.25rem; }
+    #controls { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
+    #controls select, #controls button { padding: .4rem .6rem; font-size: 1rem; }
+    [hidden] { display: none !important; }
+    #status.error { color: #ff8080; }
+    @media (min-width: 900px) { main { grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); align-items: start; } }
+  </style>
+</head>
+<body>
+  <h1>AVR demo board</h1>
+  <p>Vintage 8-bit AVR microcontrollers on <a href="https://github.com/atoomnetmarc/AVR-demo-board">their own demo boards</a>. Your browser simulates the chip and runs the firmware.</p>
+  <main>
+    <div id="board"><canvas id="canvas" role="img"></canvas></div>
+    <div>
+      <div id="controls">
+        <label for="program">Program</label>
+        <select id="program"></select>
+        <button type="button" id="reset">Reset</button>
+        <button type="button" id="pause">Pause</button>
+        <button type="button" id="clear">Clear</button>
+      </div>
+      <p id="text"></p>
+      <table id="score" hidden>
+        <thead><tr><td></td><th scope="col">Player 1 (A)</th><th scope="col">Player 2 (L)</th></tr></thead>
+        <tbody>
+          <tr id="round"><th scope="row">This round</th><td></td><td></td></tr>
+          <tr id="best"><th scope="row">Best time</th><td></td><td></td></tr>
+          <tr id="wins"><th scope="row">Wins</th><td></td><td></td></tr>
+        </tbody>
+      </table>
+      <p id="chip"></p>
+      <p id="status" role="status">Loading...</p>
+    </div>
+  </main>
+  <footer>
+    <p>The simulator is <a href="https://github.com/buserror/simavr/tree/EOL">simavr</a> (<a href="licenses/simavr.txt">GPL-3.0</a>). The <a href="https://github.com/atoomnetmarc/AVR-demo-board/tree/main/demo">source of this demo</a> has the build script.</p>
+  </footer>
+  <script type="module" src="main.js"></script>
+</body>
+</html>
